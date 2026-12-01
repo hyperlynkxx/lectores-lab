@@ -1187,19 +1187,19 @@
   {
    "nombre": "Sensemaking",
    "autor": "Karl Weick, Sensemaking in Organizations (1995)",
-   "que": "The ongoing process by which a person builds a plausible reading of what is happening to them while it happens. It names the interpretive layer you want to isolate.",
+   "que": "The ongoing process by which a person builds a plausible reading of what is happening to them while it happens. It names the interpretive layer the essay wants to isolate.",
    "oracion": "b02s1"
   },
   {
    "nombre": "Media ecology",
-   "autor": "Neil Postman (1968), sobre McLuhan",
+   "autor": "Neil Postman (1968), after McLuhan",
    "que": "The study of media as environments: not tools one uses but surroundings that structure the perception, understanding and feeling of those who live inside them.",
    "oracion": "b02s1"
   },
   {
    "nombre": "Interpretant",
-   "autor": "Charles S. Peirce (fines del siglo XIX)",
-   "que": "In Peirce's semiotics, the effect a sign produces in a mind: the third term without which there is no meaning. What gets offloaded, in your essay, is the production of the interpretant.",
+   "autor": "Charles S. Peirce (late 19th century)",
+   "que": "In Peirce's semiotics, the effect a sign produces in a mind: the third term without which there is no meaning. What gets offloaded, in the essay, is the production of the interpretant.",
    "oracion": "b02s1"
   },
   {
@@ -1210,7 +1210,7 @@
   },
   {
    "nombre": "Interpassivity",
-   "autor": "Robert Pfaller (1996); desarrollada por Slavoj Žižek",
+   "autor": "Robert Pfaller (1996); developed by Slavoj Žižek",
    "que": "Delegating to another, or to an object, the experience one should have oneself: the canned laughter that laughs for the viewer. The exact name for watching someone else react for you.",
    "oracion": "b02s1"
   },
@@ -1229,13 +1229,13 @@
   {
    "nombre": "Web of belief",
    "autor": "W. V. O. Quine and J. S. Ullian, The Web of Belief (1970)",
-   "que": "Beliefs do not stand alone but as a web, each resting on others, and a new one fits into what is already there. It names exactly the \"interdependent\" you add to Goffman.",
+   "que": "Beliefs do not stand alone but as a web, each resting on others, and a new one fits into what is already there. It names exactly what the essay adds to Goffman.",
    "oracion": "b04s2"
   },
   {
    "nombre": "Frame analysis",
    "autor": "Erving Goffman, Frame Analysis (1974)",
-   "que": "Frames are the schemata with which a person answers \"what is going on here\": they organize experience before any judgment. It is the concept you name.",
+   "que": "Frames are the schemata with which a person answers \"what is going on here\": they organize experience before any judgment. It is the concept the essay names.",
    "oracion": "b04s2"
   },
   {
@@ -1258,7 +1258,7 @@
   },
   {
    "nombre": "Mainstreaming",
-   "autor": "George Gerbner and colegas, teoría del cultivo (1980)",
+   "autor": "George Gerbner and colleagues, cultivation theory (1980)",
    "que": "Prolonged exposure to television brings the worldviews of different groups closer to a common one. Consensus through massiveness.",
    "oracion": "b06s3"
   },
@@ -1277,7 +1277,7 @@
   {
    "nombre": "Sensegiving",
    "autor": "Dennis Gioia and Kumar Chittipeddi (1991)",
-   "que": "The attempt to influence how others make sense, steering them toward a definition of reality. A field term for your \"emitter\".",
+   "que": "The attempt to influence how others make sense, steering them toward a definition of reality. A field term for the essay's \"provider\".",
    "oracion": "b09s1"
   },
   {
@@ -1288,14 +1288,14 @@
   },
   {
    "nombre": "Negative capability",
-   "autor": "John Keats (1817); retomada por Wilfred Bion (1970)",
+   "autor": "John Keats (1817); taken up by Wilfred Bion (1970)",
    "que": "Being able to remain in uncertainty and doubt without irritably reaching after an answer. It is what instant epistemic relief erodes.",
    "oracion": "b14s1"
   },
   {
    "nombre": "Need for cognitive closure",
-   "autor": "Arie Kruglanski; escala de Webster and Kruglanski (1994)",
-   "que": "The desire for a firm answer to a question, any answer, rather than remaining in ambiguity. The relief you name is its satisfaction.",
+   "autor": "Arie Kruglanski; scale by Webster and Kruglanski (1994)",
+   "que": "The desire for a firm answer to a question, any answer, rather than remaining in ambiguity. The relief the essay names is its satisfaction.",
    "oracion": "b14s1"
   },
   {
@@ -1318,14 +1318,14 @@
   },
   {
    "nombre": "Self-incurred immaturity",
-   "autor": "Immanuel Kant, «¿Qué es la Ilustración?» (1784)",
-   "que": "The inability to use one's own understanding without another's guidance, when what is lacking is not understanding but resolve. It is your example, two centuries earlier.",
+   "autor": "Immanuel Kant, \"What Is Enlightenment?\" (1784)",
+   "que": "The inability to use one's own understanding without another's guidance, when what is lacking is not understanding but resolve. It is the essay's example, two centuries earlier.",
    "oracion": "b15s2"
   },
   {
    "nombre": "Social referencing",
    "autor": "Joseph Campos and Craig Stenberg (1981)",
-   "que": "Faced with something ambiguous, the infant looks at an adult's face to know how to interpret it before reacting. It is your streamer scene, in its childhood form.",
+   "que": "Faced with something ambiguous, the infant looks at an adult's face to know how to interpret it before reacting. It is the essay's streamer scene, in its childhood form.",
    "oracion": "b18s2"
   },
   {
@@ -1354,7 +1354,7 @@
   },
   {
    "nombre": "The Daily Me",
-   "autor": "Nicholas Negroponte (1995); retomado por Cass Sunstein, Republic.com (2001)",
+   "autor": "Nicholas Negroponte (1995); taken up by Cass Sunstein, Republic.com (2001)",
    "que": "The personalized newspaper that brings each reader only what they want, and the loss of a common experience that this implies.",
    "oracion": "b19s4"
   },
@@ -1366,8 +1366,8 @@
   },
   {
    "nombre": "Panta rhei",
-   "autor": "Heráclito (siglo VI a. C.)",
-   "que": "No one steps in the same river twice: the river changes and so does the one who steps in. It is your sentence, in its oldest version.",
+   "autor": "Heraclitus (6th century BC)",
+   "que": "No one steps in the same river twice: the river changes and so does the one who steps in. It is the essay's sentence, in its oldest version.",
    "oracion": "b20s2"
   },
   {
@@ -1379,7 +1379,7 @@
   {
    "nombre": "Assimilation and accommodation",
    "autor": "Jean Piaget",
-   "que": "The new is assimilated into the schemas one already has, or the schemas accommodate to the new. Your people always assimilate.",
+   "que": "The new is assimilated into the schemas one already has, or the schemas accommodate to the new. The people in the essay mostly assimilate.",
    "oracion": "b20s4"
   },
   {
@@ -1390,7 +1390,7 @@
   },
   {
    "nombre": "Fore-structure of understanding",
-   "autor": "Martin Heidegger, Ser and tiempo (1927)",
+   "autor": "Martin Heidegger, Being and Time (1927)",
    "que": "Every interpretation starts from what is already had, seen and conceived in advance: there is no understanding without a prior frame.",
    "oracion": "b20s4"
   },
@@ -1408,7 +1408,7 @@
   },
   {
    "nombre": "Colonization of the lifeworld",
-   "autor": "Jürgen Habermas, Teoría de la acción comunicativa (1981)",
+   "autor": "Jürgen Habermas, The Theory of Communicative Action (1981)",
    "que": "Systems entering the ground where people produced meaning on their own, and replacing it.",
    "oracion": "b21s2"
   },

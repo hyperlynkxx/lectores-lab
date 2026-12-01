@@ -154,7 +154,7 @@ export function Leer() {
       )}
 
       {sel && modo === "preguntar" && <Companion ancla={sel} cerrar={() => setModo(null)} />}
-      {sel && modo !== "comentar" && <BarraSeleccion ancla={sel} poner={setModo} limpiar={cerrar} lector={esLector} />}
+      {sel && !modo && <BarraSeleccion ancla={sel} poner={setModo} limpiar={cerrar} lector={esLector} />}
     </main>
   )
 }

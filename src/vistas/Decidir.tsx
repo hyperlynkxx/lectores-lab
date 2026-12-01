@@ -5,6 +5,10 @@ import { linkAlt } from "../lib/url.ts"
 /* /decidir: lo primero que abre Teo. Cada pieza con sus tres alternativas lado a lado, lo decidido solo,
    y las casillas, guardadas en este navegador y exportables. En castellano: lo lee Teo. */
 const CLAVE = "lectores-lab:decidir"
+
+/* las capturas de docs/capturas/ (las saca pruebas/capturas.cjs, solo con lectores inventados) */
+const CAPTURAS = import.meta.glob("../../docs/capturas/*.png", { eager: true, query: "?url", import: "default" }) as Record<string, string>
+const captura = (n: string) => CAPTURAS[`../../docs/capturas/${n}.png`]
 type Respuestas = Record<string, { opcion?: string; nota?: string }>
 
 export function Decidir() {
@@ -51,6 +55,10 @@ export function Decidir() {
                 <span className="dec-letra">{a.alt.toUpperCase()}</span>
                 <strong>{a.nombre}</strong>
                 {p.recomendada === a.alt && <span className="chip chip-aprobado">la que recomiendo</span>}
+                <span className="dec-capturas">
+                  {captura(`${p.pieza}-${a.alt}-compu`) && <img src={captura(`${p.pieza}-${a.alt}-compu`)} alt={`${a.nombre} en la computadora`} loading="lazy" />}
+                  {captura(`${p.pieza}-${a.alt}-celu`) && <img className="celu" src={captura(`${p.pieza}-${a.alt}-celu`)} alt={`${a.nombre} en el celular`} loading="lazy" />}
+                </span>
                 <span className="dec-que">{a.que}</span>
                 <span className="essay-caption">Abrir →</span>
               </a>

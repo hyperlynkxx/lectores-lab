@@ -97,7 +97,37 @@ const oracionDe = (frase) => {
   for (const b of bloques) for (const o of b.oraciones) if (plano(o).includes(f)) return o.id;
   return null;
 };
-const fijados = capa.fijados.map((f) => ({ nombre: f.nombre.en, autor: f.autor, que: f.que.en, oracion: oracionDe(f.frase) }));
+/* la capa le habla a Teo («your essay») y sus autores están en castellano: el lector necesita la otra voz */
+const VOZ = [
+  ['the interpretive layer you want to isolate', 'the interpretive layer the essay wants to isolate'],
+  ['in your essay', 'in the essay'],
+  ['the "interdependent" you add to Goffman', 'what the essay adds to Goffman'],
+  ['It is the concept you name.', 'It is the concept the essay names.'],
+  ['your "emitter"', 'the essay\'s "provider"'],
+  ['The relief you name', 'The relief the essay names'],
+  ['It is your example', 'It is the essay\'s example'],
+  ['your streamer scene', 'the essay\'s streamer scene'],
+  ['It is your sentence', 'It is the essay\'s sentence'],
+  ['Your people always assimilate.', 'The people in the essay mostly assimilate.'],
+];
+const AUTOR = [
+  [', sobre McLuhan', ', after McLuhan'],
+  [' and colegas, teoría del cultivo', ' and colleagues, cultivation theory'],
+  ['fines del siglo XIX', 'late 19th century'],
+  ['Ser and tiempo', 'Being and Time'],
+  ['Teoría de la acción comunicativa', 'The Theory of Communicative Action'],
+  ['; retomada por', '; taken up by'],
+  ['; retomado por', '; taken up by'],
+  ['; desarrollada por', '; developed by'],
+  ['siglo VI a. C.', '6th century BC'],
+  ['Heráclito', 'Heraclitus'],
+  ['; escala de', '; scale by'],
+  ['«¿Qué es la Ilustración?»', '"What Is Enlightenment?"'],
+];
+const cambiar = (s, pares) => pares.reduce((x, [a, b]) => x.split(a).join(b), s);
+const fijados = capa.fijados.map((f) => ({ nombre: f.nombre.en, autor: cambiar(f.autor, AUTOR), que: cambiar(f.que.en, VOZ), oracion: oracionDe(f.frase) }));
+const quedan = fijados.filter((f) => /\byour\b|\byou (want|name|add)\b/i.test(f.que) || /[áéíóúñ«]| y | sobre /.test(f.autor));
+if (quedan.length) console.log('Revisar la voz o el idioma de:', quedan.map((f) => `${f.nombre} (${f.autor})`).join('; '));
 const sinAncla = fijados.filter((f) => !f.oracion);
 
 mkdirSync('src/datos', { recursive: true });

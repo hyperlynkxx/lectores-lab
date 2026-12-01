@@ -1283,3 +1283,74 @@
     padding-left: 36px;
   }
 }
+
+/* en el margen, el texto se corre a la izquierda: la cabeza va con él */
+.alt-comentar-a .leer-cabeza {
+  max-width: 1040px;
+}
+.alt-comentar-a .leer-cabeza > * {
+  max-width: 680px;
+}
+.leer-cabeza a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+@media (max-width: 1100px) {
+  .alt-comentar-a .leer-cuerpo,
+  .alt-comentar-a .leer-cabeza {
+    max-width: 680px;
+  }
+}
+.alt-bandeja-c .leer-cabeza {
+  max-width: 680px;
+}
+.ix-cabeza .essay-caption a {
+  color: inherit;
+}
+@media (max-width: 640px) {
+  /* la barra en dos filas y no en tres: la marca y quién arriba, la navegación abajo */
+  .barra {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    row-gap: 6px;
+  }
+  .barra-izq {
+    display: contents;
+  }
+  .barra-marca {
+    grid-row: 1;
+    grid-column: 1;
+    align-self: center;
+  }
+  .barra-der {
+    grid-row: 1;
+    grid-column: 2;
+    gap: 8px;
+  }
+  .barra-nav {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+  .barra-der .inventado {
+    display: none;
+  }
+}
+.dec-capturas {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  width: 100%;
+}
+.dec-capturas img {
+  min-width: 0;
+  flex: 3;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  object-fit: cover;
+  object-position: top;
+  aspect-ratio: 1280 / 900;
+}
+.dec-capturas img.celu {
+  flex: 1;
+  aspect-ratio: 375 / 812;
+}
