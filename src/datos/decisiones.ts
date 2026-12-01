@@ -69,6 +69,9 @@ export const DECIDIDO: { que: string; porque: string }[] = [
   { que: "En el sitio publicado, lo que manda un lector lo ve Teo solo en el mismo navegador.", porque: "Sin backend no hay dónde juntarlo. Para probar dos lectores a la vez está el servidor local (npm run servidor y ?almacen=servidor). El backend real es la etapa 7." },
   { que: "El companion contesta con lo preescrito (15 pasajes) y, donde no hay, con los conceptos fijados de la capa del fragmento.", porque: "Así casi todo el fragmento tiene algo útil sin servidor. Lo que se pregunta libre se guarda y Teo lo ve en la bandeja." },
   { que: "Lo que ve el lector, en inglés; lo que ve Teo en /decidir, en castellano.", porque: "Lo pide CORRIDA.md: Cat lee en inglés." },
+  { que: "Los conceptos fijados de la capa se muestran al lector reescritos a su voz («the essay» en vez de «your essay») y con los autores en inglés.", porque: "La capa está escrita para Teo. El cambio lo hace scripts/fragmento.mjs con una lista fija, y avisa si queda algo dirigido a Teo." },
+  { que: "Queda para la etapa 7: que un lector no pueda escribir como si fuera Teo.", porque: "Lector y Teo cierran con la misma llave de datos del lector, así que el campo «autor» no está firmado. Sin servidor no hay cómo; el Worker lo resuelve verificando quién manda." },
+  { que: "Queda para después: elegir pasajes con el teclado.", porque: "Las oraciones se tocan con el mouse o el dedo; los conceptos y el ¶ sí son botones. Hacer tabulables las 59 oraciones necesita otro diseño de foco." },
 ]
 
 /* las decisiones que son de Teo */
