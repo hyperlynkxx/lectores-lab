@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "lab-dev", "runtimeExecutable": "npx", "runtimeArgs": ["vite", "--port", "5191", "--strictPort"], "port": 5191 },
+    { "name": "lab-servidor", "runtimeExecutable": "node", "runtimeArgs": ["servidor/almacen.mjs", "--limpio"], "port": 5192 }
+  ]
+}

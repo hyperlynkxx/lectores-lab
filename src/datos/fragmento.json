@@ -1,0 +1,1422 @@
+{
+ "slug": "interpretative-amputation",
+ "titulo": "Interpretative Amputation",
+ "fecha": "2026-11-10",
+ "url": "https://www.hyperlynkx.com/f/interpretative-amputation",
+ "bloques": [
+  {
+   "id": "b01",
+   "tipo": "h2",
+   "seccion": "An introduction",
+   "oraciones": [
+    {
+     "id": "b01s1",
+     "partes": [
+      {
+       "t": "An introduction"
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "tipo": "p",
+   "seccion": "An introduction",
+   "oraciones": [
+    {
+     "id": "b02s1",
+     "partes": [
+      {
+       "t": "A short piece on one thing a medium can do: reach the "
+      },
+      {
+       "t": "inner mechanisms",
+       "b": 1,
+       "k": "b02k1"
+      },
+      {
+       "t": " we use to "
+      },
+      {
+       "t": "interpret and represent",
+       "i": 1
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b02s2",
+     "partes": [
+      {
+       "t": "I want to focus on "
+      },
+      {
+       "t": "that layer of human experience",
+       "b": 1,
+       "k": "b02k2"
+      },
+      {
+       "t": ", and not on what has already been written about the effect of media on our beliefs, our identity and the more consequential aspects of experience."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "tipo": "p",
+   "seccion": "An introduction",
+   "oraciones": [
+    {
+     "id": "b03s1",
+     "partes": [
+      {
+       "t": "I want to focus on the interpretational layer rather than the beliefs one."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b03s2",
+     "partes": [
+      {
+       "t": "But I think understanding the concept of frame by Erving Goffman's helps us understand where I'm going."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "tipo": "p",
+   "seccion": "An introduction",
+   "oraciones": [
+    {
+     "id": "b04s1",
+     "partes": [
+      {
+       "t": "Frame",
+       "b": 1,
+       "k": "b04k1"
+      },
+      {
+       "t": ": \"an abstract set of organizational premises or cultural definitions that people use to interpret, structure, and make sense of social events and their own subjective involvement in them\"."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b04s2",
+     "partes": [
+      {
+       "t": "And this idea of mechanisms that not only store cristalized information & beliefs but structure the creations of new ones."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "tipo": "p",
+   "seccion": "An introduction",
+   "oraciones": [
+    {
+     "id": "b05s1",
+     "partes": [
+      {
+       "t": "As Catherine and I talked about, we used to live in more of a "
+      },
+      {
+       "t": "monoculture",
+       "b": 1,
+       "k": "b05k1"
+      },
+      {
+       "t": ", with a distorted but stable consumption of information due to the "
+      },
+      {
+       "t": "centralized nature of media",
+       "i": 1
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b05s2",
+     "partes": [
+      {
+       "t": "But that effect is still more on "
+      },
+      {
+       "t": "beliefs",
+       "b": 1,
+       "k": "b05k2"
+      },
+      {
+       "t": " than on the "
+      },
+      {
+       "t": "interpretational mechanisms",
+       "i": 1
+      },
+      {
+       "t": " (obviously the layers consequential to interpretation still have some effect on the interpretational layers themselves, even though they \"come next\", but that's not the focus of today's piece.)"
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "tipo": "p",
+   "seccion": "An introduction",
+   "oraciones": [
+    {
+     "id": "b06s1",
+     "partes": [
+      {
+       "t": "Also, that past (not so past) centralized media was "
+      },
+      {
+       "t": "massive in its logistics",
+       "b": 1,
+       "k": "b06k1"
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b06s2",
+     "partes": [
+      {
+       "t": "It was also non-algorithmic, "
+      },
+      {
+       "t": "neither personalized nor tailored",
+       "b": 1,
+       "k": "b06k2"
+      },
+      {
+       "t": " to the individual's observation of reality."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b06s3",
+     "partes": [
+      {
+       "t": "It produced "
+      },
+      {
+       "t": "general consensus",
+       "b": 1,
+       "k": "b06k3"
+      },
+      {
+       "t": " through the mass scale of its consumption and the generality of its content."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "tipo": "h2",
+   "seccion": "Interpretative Offloading",
+   "oraciones": [
+    {
+     "id": "b07s1",
+     "partes": [
+      {
+       "t": "Interpretative Offloading"
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "tipo": "p",
+   "seccion": "Interpretative Offloading",
+   "oraciones": [
+    {
+     "id": "b08s1",
+     "partes": [
+      {
+       "t": "What I want to conceptualize is the effect of the "
+      },
+      {
+       "t": "instant offloading of interpretation",
+       "b": 1,
+       "k": "b08k1"
+      },
+      {
+       "t": " by an individual."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "tipo": "p",
+   "seccion": "Interpretative Offloading",
+   "oraciones": [
+    {
+     "id": "b09s1",
+     "partes": [
+      {
+       "t": "I call the one who offloads the "
+      },
+      {
+       "t": "interpretive offloader",
+       "b": 1,
+       "k": "b09k1"
+      },
+      {
+       "t": ", or delegator, and the one who provides the "
+      },
+      {
+       "t": "sensegiver",
+       "i": 1
+      },
+      {
+       "t": ", or "
+      },
+      {
+       "t": "interpretation provider.",
+       "b": 1,
+       "k": "b09k2"
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "tipo": "p",
+   "seccion": "Interpretative Offloading",
+   "oraciones": [
+    {
+     "id": "b10s1",
+     "partes": [
+      {
+       "t": "A "
+      },
+      {
+       "t": "meta-dynamic",
+       "b": 1,
+       "k": "b10k1"
+      },
+      {
+       "t": " can assert itself at many layers; here, three:"
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "tipo": "li",
+   "seccion": "Interpretative Offloading",
+   "oraciones": [
+    {
+     "id": "b11s1",
+     "partes": [
+      {
+       "t": "Cognitive offloading",
+       "b": 1,
+       "k": "b11k1"
+      },
+      {
+       "t": ", where what is lost is effort, and with it neuroplasticity."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "tipo": "li",
+   "seccion": "Interpretative Offloading",
+   "oraciones": [
+    {
+     "id": "b12s1",
+     "partes": [
+      {
+       "t": "Identity and belief offloading",
+       "b": 1,
+       "k": "b12k1"
+      },
+      {
+       "t": ", onto religion, media and social groups."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "tipo": "li",
+   "seccion": "Interpretative Offloading",
+   "oraciones": [
+    {
+     "id": "b13s1",
+     "partes": [
+      {
+       "t": "Interpretational offloading",
+       "b": 1,
+       "k": "b13k1"
+      },
+      {
+       "t": ", where what is lost is the "
+      },
+      {
+       "t": "inner connection to symbols",
+       "i": 1
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "tipo": "p",
+   "seccion": "Interpretative Offloading",
+   "oraciones": [
+    {
+     "id": "b14s1",
+     "partes": [
+      {
+       "t": "All these kinds of offloading of internal mechanisms give you an "
+      },
+      {
+       "t": "instant sense of relief",
+       "b": 1,
+       "k": "b14k1"
+      },
+      {
+       "t": " and a saving of resources."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b14s2",
+     "partes": [
+      {
+       "t": "But it leads to the "
+      },
+      {
+       "t": "deskilling",
+       "b": 1,
+       "k": "b14k2"
+      },
+      {
+       "t": " of those mechanisms: they atrophy."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b14s3",
+     "partes": [
+      {
+       "t": "Cognitive offloading",
+       "b": 1,
+       "k": "b14k3"
+      },
+      {
+       "t": " to technology, AI and politics has already been widely discussed."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "tipo": "p",
+   "seccion": "Interpretative Offloading",
+   "oraciones": [
+    {
+     "id": "b15s1",
+     "partes": [
+      {
+       "t": "A simple example of "
+      },
+      {
+       "t": "belief offloading",
+       "b": 1,
+       "k": "b15k1"
+      },
+      {
+       "t": ": I used to belong to many "
+      },
+      {
+       "t": "politically themed groups",
+       "b": 1,
+       "k": "b15k2"
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b15s2",
+     "partes": [
+      {
+       "t": "One thing you see constantly is moral, political or economic questions answered with \"X person, influencer or politician said X\", rather than with beliefs held through "
+      },
+      {
+       "t": "bottom-up, intrinsic construction",
+       "b": 1,
+       "k": "b15k3"
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b15s3",
+     "partes": [
+      {
+       "t": "Many people on both sides of the political spectrum "
+      },
+      {
+       "t": "offload the argumentation and construction",
+       "b": 1,
+       "k": "b15k4"
+      },
+      {
+       "t": " of their beliefs and political positions onto digestible, "
+      },
+      {
+       "t": "premanufactured",
+       "i": 1
+      },
+      {
+       "t": " thought."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b15s4",
+     "partes": [
+      {
+       "t": "These providers offer relief and reassurance at whatever layer they operate, but they "
+      },
+      {
+       "t": "arrest the development",
+       "b": 1,
+       "k": "b15k5"
+      },
+      {
+       "t": " of the corresponding internal mechanisms."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b15s5",
+     "partes": [
+      {
+       "t": "The individual is left "
+      },
+      {
+       "t": "vulnerable",
+       "b": 1,
+       "k": "b15k6"
+      },
+      {
+       "t": " by this lack."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b15s6",
+     "partes": [
+      {
+       "t": "They are left stranded unless they are constantly provided with a "
+      },
+      {
+       "t": "representational picture of reality",
+       "b": 1,
+       "k": "b15k7"
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "tipo": "p",
+   "seccion": "Interpretative Offloading",
+   "oraciones": [
+    {
+     "id": "b16s1",
+     "partes": [
+      {
+       "t": "In this piece, though, I want to make an argument that goes "
+      },
+      {
+       "t": "beyond belief and cognitive offloading",
+       "b": 1,
+       "k": "b16k1"
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b16s2",
+     "partes": [
+      {
+       "t": "The offloading of even "
+      },
+      {
+       "t": "instant interpretations",
+       "b": 1,
+       "k": "b16k2"
+      },
+      {
+       "t": ": I will explain this dynamic with an example."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "tipo": "h2",
+   "seccion": "Reaction Content",
+   "oraciones": [
+    {
+     "id": "b17s1",
+     "partes": [
+      {
+       "t": "Reaction Content"
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "tipo": "p",
+   "seccion": "Reaction Content",
+   "oraciones": [
+    {
+     "id": "b18s1",
+     "partes": [
+      {
+       "t": "The first example that came to mind, and one I have witnessed personally, is "
+      },
+      {
+       "t": "live streaming and reaction content",
+       "b": 1,
+       "k": "b18k1"
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b18s2",
+     "partes": [
+      {
+       "t": "There I've seen people halt the interpretational outpouring of their minds to wait for the interpretation of the \"provider\", a kind of adult "
+      },
+      {
+       "t": "social referencing",
+       "b": 1,
+       "k": "b18k2"
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "tipo": "p",
+   "seccion": "Reaction Content",
+   "oraciones": [
+    {
+     "id": "b19s1",
+     "partes": [
+      {
+       "t": "Reaction channels now immerse people in a form of offloading that "
+      },
+      {
+       "t": "exceeds",
+       "b": 1,
+       "k": "b19k1"
+      },
+      {
+       "t": " cognitive offloading, social interaction, motivation or the construction of their own epistemic foundations ("
+      },
+      {
+       "t": "epistemic agency",
+       "i": 1
+      },
+      {
+       "t": "): what they offload is "
+      },
+      {
+       "t": "the representation of instant reality itself",
+       "b": 1,
+       "k": "b19k2"
+      },
+      {
+       "t": ", including its emotional state and tone, its depth, and the perspective through which a phenomenon of life is read, be it psychological, medical, generational, linguistic or any other domain of shared reality representation."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b19s2",
+     "partes": [
+      {
+       "t": "They are offloading their own "
+      },
+      {
+       "t": "representational machine",
+       "b": 1,
+       "k": "b19k3"
+      },
+      {
+       "t": ", their sense making machine."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b19s3",
+     "partes": [
+      {
+       "t": "The greatest threat I see in AI (I am not anti-AI: I believe it can and should be used to improve cognitive development, not to offload it) is the much-discussed "
+      },
+      {
+       "t": "cognitive offloading",
+       "b": 1,
+       "k": "b19k4"
+      },
+      {
+       "t": ", but more specifically its capacity to provide not only "
+      },
+      {
+       "t": "epistemic relief",
+       "i": 1
+      },
+      {
+       "t": " but the possibility of "
+      },
+      {
+       "t": "offloading interpretive mechanisms",
+       "b": 1,
+       "k": "b19k5"
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b19s4",
+     "partes": [
+      {
+       "t": "Unlike the television of the 1980s, which was entirely generalized and organized around major events, AI can provide answers at any layer (epistemic, identity, cognitive, representational) in a way that is "
+      },
+      {
+       "t": "extremely personalized",
+       "b": 1,
+       "k": "b19k6"
+      },
+      {
+       "t": ", tailored not only to you but to the "
+      },
+      {
+       "t": "metaphysical reality",
+       "i": 1
+      },
+      {
+       "t": " "
+      },
+      {
+       "t": "you",
+       "i": 1
+      },
+      {
+       "t": " inhabit."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b20",
+   "tipo": "p",
+   "seccion": "Reaction Content",
+   "oraciones": [
+    {
+     "id": "b20s1",
+     "partes": [
+      {
+       "t": "Every action and every new phenomenon that is represented requires "
+      },
+      {
+       "t": "a new act of framing",
+       "b": 1,
+       "k": "b20k1"
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b20s2",
+     "partes": [
+      {
+       "t": "Even when the same phenomenon recurs, both the subject and the context have changed."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b20s3",
+     "partes": [
+      {
+       "t": "So you never stop making new frame representations."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b20s4",
+     "partes": [
+      {
+       "t": "Some people maintain their new frames really closely related and created from their preexisting frames."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b21",
+   "tipo": "p",
+   "seccion": "Reaction Content",
+   "oraciones": [
+    {
+     "id": "b21s1",
+     "partes": [
+      {
+       "t": "So, what I'm trying to make is that when you are watching to another streamer, react to the same content at the same time that you are experiencing that new phenomenon, that dynamic is "
+      },
+      {
+       "t": "interjecting with your own organic representational process",
+       "b": 1,
+       "k": "b21k1"
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b21s2",
+     "partes": [
+      {
+       "t": "Because the frames that you are adding or modifying or creating are being externally provided: they are being "
+      },
+      {
+       "t": "outsourced to another person",
+       "b": 1,
+       "k": "b21k2"
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b22",
+   "tipo": "p",
+   "seccion": "Reaction Content",
+   "oraciones": [
+    {
+     "id": "b22s1",
+     "partes": [
+      {
+       "t": "That's the problem.",
+       "b": 1,
+       "k": "b22k1"
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b23",
+   "tipo": "h2",
+   "seccion": "Systemic Approach",
+   "oraciones": [
+    {
+     "id": "b23s1",
+     "partes": [
+      {
+       "t": "Systemic Approach"
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b24",
+   "tipo": "p",
+   "seccion": "Systemic Approach",
+   "oraciones": [
+    {
+     "id": "b24s1",
+     "partes": [
+      {
+       "t": "My argument is that we are leaning now to these systems that facilitate not only information, not only categorization, but also "
+      },
+      {
+       "t": "re-established and manufacture interpretations and representations of reality",
+       "b": 1,
+       "k": "b24k1"
+      },
+      {
+       "t": " in which we therefore start to offload that representational mechanism process."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b25",
+   "tipo": "p",
+   "seccion": "Systemic Approach",
+   "oraciones": [
+    {
+     "id": "b25s1",
+     "partes": [
+      {
+       "t": "The instant, autonomic, default and unconscious Interpretative Offloading leads to the erosion of people's capacity to represent reality for themselves."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b25s2",
+     "partes": [
+      {
+       "t": "Given this propensity of the human mind, the systems that supply the technology (the hardware and software that make this interaction ever more "
+      },
+      {
+       "t": "seamless",
+       "b": 1,
+       "k": "b25k1"
+      },
+      {
+       "t": ", be it AI, streaming platforms or anything else) keep growing and winning."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b26",
+   "tipo": "h2",
+   "seccion": "Differences between then and now",
+   "oraciones": [
+    {
+     "id": "b26s1",
+     "partes": [
+      {
+       "t": "Differences between then and now"
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b27",
+   "tipo": "p",
+   "seccion": "Differences between then and now",
+   "oraciones": [
+    {
+     "id": "b27s1",
+     "partes": [
+      {
+       "t": "Before, you were able to develop your own "
+      },
+      {
+       "t": "instant representations",
+       "b": 1,
+       "k": "b27k1"
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b27s2",
+     "partes": [
+      {
+       "t": "You were maybe silenced, or epistemically contaminated and polluted, so that your representations, and even your epistemic structure, could be "
+      },
+      {
+       "t": "shattered",
+       "i": 1
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b27s3",
+     "partes": [
+      {
+       "t": "But the first few instances of representation weren't being "
+      },
+      {
+       "t": "interjected",
+       "b": 1,
+       "k": "b27k2"
+      },
+      {
+       "t": " as much as they are today, I'd argue."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b27s4",
+     "partes": [
+      {
+       "t": "I am not proposing that particular beliefs or interpretations are worse or more oppressive than before, but rather that the "
+      },
+      {
+       "t": "interpretive interjection",
+       "b": 1,
+       "k": "b27k3"
+      },
+      {
+       "t": " itself has been systemically disseminated into our lives."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b28",
+   "tipo": "p",
+   "seccion": "Differences between then and now",
+   "oraciones": [
+    {
+     "id": "b28s1",
+     "partes": [
+      {
+       "t": "And we have seen, in politics, both the consequences and the beneficiaries of the "
+      },
+      {
+       "t": "deskilling",
+       "b": 1,
+       "k": "b28k1"
+      },
+      {
+       "t": " of cognitive abilities."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b28s2",
+     "partes": [
+      {
+       "t": "The more gullible individuals are, and the less resistance they offer to beliefs and interpretations, the more "
+      },
+      {
+       "t": "controllable",
+       "b": 1,
+       "k": "b28k2"
+      },
+      {
+       "t": " they become."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b29",
+   "tipo": "p",
+   "seccion": "Differences between then and now",
+   "oraciones": [
+    {
+     "id": "b29s1",
+     "partes": [
+      {
+       "t": "A frame, or an ideology, that no longer clings to referential reality, nor to any sense of rationality, or "
+      },
+      {
+       "t": "conceptual congruence and coherence",
+       "b": 1,
+       "k": "b29k1"
+      },
+      {
+       "t": "."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b29s2",
+     "partes": [
+      {
+       "t": "That is the most effective belief or frame system: the ultimate survival and adaptive mechanism, one subject to ever fewer restrictions and conditions (here, conceptual and epistemic ones)."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  },
+  {
+   "id": "b30",
+   "tipo": "p",
+   "seccion": "Differences between then and now",
+   "oraciones": [
+    {
+     "id": "b30s1",
+     "partes": [
+      {
+       "t": "That's where individual "
+      },
+      {
+       "t": "delusionality",
+       "b": 1,
+       "k": "b30k1"
+      },
+      {
+       "t": " comes in."
+      }
+     ],
+     "sep": " "
+    },
+    {
+     "id": "b30s2",
+     "partes": [
+      {
+       "t": "Reality, sense and rationality no longer have a chokehold on them."
+      }
+     ],
+     "sep": ""
+    }
+   ]
+  }
+ ],
+ "fijados": [
+  {
+   "nombre": "Sensemaking",
+   "autor": "Karl Weick, Sensemaking in Organizations (1995)",
+   "que": "The ongoing process by which a person builds a plausible reading of what is happening to them while it happens. It names the interpretive layer you want to isolate.",
+   "oracion": "b02s1"
+  },
+  {
+   "nombre": "Media ecology",
+   "autor": "Neil Postman (1968), sobre McLuhan",
+   "que": "The study of media as environments: not tools one uses but surroundings that structure the perception, understanding and feeling of those who live inside them.",
+   "oracion": "b02s1"
+  },
+  {
+   "nombre": "Interpretant",
+   "autor": "Charles S. Peirce (fines del siglo XIX)",
+   "que": "In Peirce's semiotics, the effect a sign produces in a mind: the third term without which there is no meaning. What gets offloaded, in your essay, is the production of the interpretant.",
+   "oracion": "b02s1"
+  },
+  {
+   "nombre": "Scaffolding",
+   "autor": "David Wood, Jerome Bruner and Gail Ross (1976)",
+   "que": "The support an adult gives a child, withdrawn as the child becomes able to do it alone. Offloading that is never withdrawn is its inverse.",
+   "oracion": "b02s1"
+  },
+  {
+   "nombre": "Interpassivity",
+   "autor": "Robert Pfaller (1996); desarrollada por Slavoj Žižek",
+   "que": "Delegating to another, or to an object, the experience one should have oneself: the canned laughter that laughs for the viewer. The exact name for watching someone else react for you.",
+   "oracion": "b02s1"
+  },
+  {
+   "nombre": "Self-authorship",
+   "autor": "Robert Kegan; Marcia Baxter Magolda",
+   "que": "The capacity to define one's own beliefs and identity from within, instead of taking them from authorities.",
+   "oracion": "b02s1"
+  },
+  {
+   "nombre": "Homophily",
+   "autor": "Miller McPherson, Lynn Smith-Lovin and James Cook (2001)",
+   "que": "Networks form among the similar, and that homogenizes the information that circulates in them.",
+   "oracion": "b02s1"
+  },
+  {
+   "nombre": "Web of belief",
+   "autor": "W. V. O. Quine and J. S. Ullian, The Web of Belief (1970)",
+   "que": "Beliefs do not stand alone but as a web, each resting on others, and a new one fits into what is already there. It names exactly the \"interdependent\" you add to Goffman.",
+   "oracion": "b04s2"
+  },
+  {
+   "nombre": "Frame analysis",
+   "autor": "Erving Goffman, Frame Analysis (1974)",
+   "que": "Frames are the schemata with which a person answers \"what is going on here\": they organize experience before any judgment. It is the concept you name.",
+   "oracion": "b04s2"
+  },
+  {
+   "nombre": "Schema",
+   "autor": "Frederic Bartlett, Remembering (1932)",
+   "que": "A prior structure of knowledge that organizes how the new is perceived and remembered. The psychological antecedent of \"what affects the genesis of new thought\".",
+   "oracion": "b04s2"
+  },
+  {
+   "nombre": "Framing effect",
+   "autor": "Amos Tversky and Daniel Kahneman (1981)",
+   "que": "The same information, presented differently, produces different decisions. It shows that the frame operates before belief about the content.",
+   "oracion": "b04s2"
+  },
+  {
+   "nombre": "Imagined community",
+   "autor": "Benedict Anderson (1983)",
+   "que": "The nation as a community sustained by the simultaneous consumption of the same print: millions reading the same thing on the same day. Monoculture as a bond.",
+   "oracion": "b05s1"
+  },
+  {
+   "nombre": "Mainstreaming",
+   "autor": "George Gerbner and colegas, teoría del cultivo (1980)",
+   "que": "Prolonged exposure to television brings the worldviews of different groups closer to a common one. Consensus through massiveness.",
+   "oracion": "b06s3"
+  },
+  {
+   "nombre": "Manufacturing consent",
+   "autor": "Walter Lippmann, Public Opinion (1922); Edward Herman and Noam Chomsky (1988)",
+   "que": "Public consensus as something the media produce, not something that arises on its own. Lippmann coined it; Herman and Chomsky turned it into a model of filters.",
+   "oracion": "b06s3"
+  },
+  {
+   "nombre": "Spiral of silence",
+   "autor": "Elisabeth Noelle-Neumann (1974)",
+   "que": "Those who perceive their opinion as a minority tend to keep it to themselves, which reinforces the impression of consensus.",
+   "oracion": "b06s3"
+  },
+  {
+   "nombre": "Sensegiving",
+   "autor": "Dennis Gioia and Kumar Chittipeddi (1991)",
+   "que": "The attempt to influence how others make sense, steering them toward a definition of reality. A field term for your \"emitter\".",
+   "oracion": "b09s1"
+  },
+  {
+   "nombre": "Intolerance of ambiguity",
+   "autor": "Else Frenkel-Brunswik (1949)",
+   "que": "The tendency to experience the ambiguous as a threat and to resolve it quickly, even badly.",
+   "oracion": "b14s1"
+  },
+  {
+   "nombre": "Negative capability",
+   "autor": "John Keats (1817); retomada por Wilfred Bion (1970)",
+   "que": "Being able to remain in uncertainty and doubt without irritably reaching after an answer. It is what instant epistemic relief erodes.",
+   "oracion": "b14s1"
+  },
+  {
+   "nombre": "Need for cognitive closure",
+   "autor": "Arie Kruglanski; escala de Webster and Kruglanski (1994)",
+   "que": "The desire for a firm answer to a question, any answer, rather than remaining in ambiguity. The relief you name is its satisfaction.",
+   "oracion": "b14s1"
+  },
+  {
+   "nombre": "Moral deskilling",
+   "autor": "Shannon Vallor (2015)",
+   "que": "The loss of moral skills when technology does for us the work that exercised them.",
+   "oracion": "b14s2"
+  },
+  {
+   "nombre": "Deskilling",
+   "autor": "Harry Braverman, Labor and Monopoly Capital (1974)",
+   "que": "The loss of craft when a job is fragmented and its knowledge passes to the machine or to management.",
+   "oracion": "b14s2"
+  },
+  {
+   "nombre": "Epistemic dependence",
+   "autor": "John Hardwig (1985)",
+   "que": "Much of what we believe we believe by trusting others, without having the evidence. The point is when that is rational and when it is not.",
+   "oracion": "b15s2"
+  },
+  {
+   "nombre": "Self-incurred immaturity",
+   "autor": "Immanuel Kant, «¿Qué es la Ilustración?» (1784)",
+   "que": "The inability to use one's own understanding without another's guidance, when what is lacking is not understanding but resolve. It is your example, two centuries earlier.",
+   "oracion": "b15s2"
+  },
+  {
+   "nombre": "Social referencing",
+   "autor": "Joseph Campos and Craig Stenberg (1981)",
+   "que": "Faced with something ambiguous, the infant looks at an adult's face to know how to interpret it before reacting. It is your streamer scene, in its childhood form.",
+   "oracion": "b18s2"
+  },
+  {
+   "nombre": "Two-step flow",
+   "autor": "Elihu Katz and Paul Lazarsfeld, Personal Influence (1955)",
+   "que": "Media influence does not arrive directly: it passes through opinion leaders who interpret it for others.",
+   "oracion": "b18s2"
+  },
+  {
+   "nombre": "Extended mind",
+   "autor": "Andy Clark and David Chalmers (1998)",
+   "que": "Cognitive processes can include objects in the environment, which function as part of the mind.",
+   "oracion": "b19s1"
+  },
+  {
+   "nombre": "Cognitive miser",
+   "autor": "Susan Fiske and Shelley Taylor (1984)",
+   "que": "Processing seeks to save resources through shortcuts, and only makes an effort when motivation demands it. A rival explanation: offloading representation would be cognitive economy rather than surrender, and it depends on how much the topic matters.",
+   "oracion": "b19s1"
+  },
+  {
+   "nombre": "Cognitive offloading",
+   "autor": "Evan Risko and Sam Gilbert (2016)",
+   "que": "Using a physical action or an external object to reduce the cognitive demands of a task.",
+   "oracion": "b19s1"
+  },
+  {
+   "nombre": "The Daily Me",
+   "autor": "Nicholas Negroponte (1995); retomado por Cass Sunstein, Republic.com (2001)",
+   "que": "The personalized newspaper that brings each reader only what they want, and the loss of a common experience that this implies.",
+   "oracion": "b19s4"
+  },
+  {
+   "nombre": "Filter bubble",
+   "autor": "Eli Pariser, The Filter Bubble (2011)",
+   "que": "Algorithmic personalization that shows each person a world made to measure, without their noticing. The exact opposite of 80s television.",
+   "oracion": "b19s4"
+  },
+  {
+   "nombre": "Panta rhei",
+   "autor": "Heráclito (siglo VI a. C.)",
+   "que": "No one steps in the same river twice: the river changes and so does the one who steps in. It is your sentence, in its oldest version.",
+   "oracion": "b20s2"
+  },
+  {
+   "nombre": "Difference and repetition",
+   "autor": "Gilles Deleuze (1968)",
+   "que": "Every repetition produces difference: what returns never returns the same.",
+   "oracion": "b20s2"
+  },
+  {
+   "nombre": "Assimilation and accommodation",
+   "autor": "Jean Piaget",
+   "que": "The new is assimilated into the schemas one already has, or the schemas accommodate to the new. Your people always assimilate.",
+   "oracion": "b20s4"
+  },
+  {
+   "nombre": "Meaning perspective",
+   "autor": "Jack Mezirow (1978)",
+   "que": "The frames with which one interprets, which transform only when a dilemma forces their revision.",
+   "oracion": "b20s4"
+  },
+  {
+   "nombre": "Fore-structure of understanding",
+   "autor": "Martin Heidegger, Ser and tiempo (1927)",
+   "que": "Every interpretation starts from what is already had, seen and conceived in advance: there is no understanding without a prior frame.",
+   "oracion": "b20s4"
+  },
+  {
+   "nombre": "Anchoring effect",
+   "autor": "Amos Tversky and Daniel Kahneman (1974)",
+   "que": "A new judgment stays close to the first value at hand, even when that value is irrelevant.",
+   "oracion": "b20s4"
+  },
+  {
+   "nombre": "Minimal mutilation",
+   "autor": "W. V. O. Quine",
+   "que": "Faced with something that does not fit, the web of belief is revised by changing as little as possible: the periphery shifts and the core is preserved.",
+   "oracion": "b20s4"
+  },
+  {
+   "nombre": "Colonization of the lifeworld",
+   "autor": "Jürgen Habermas, Teoría de la acción comunicativa (1981)",
+   "que": "Systems entering the ground where people produced meaning on their own, and replacing it.",
+   "oracion": "b21s2"
+  },
+  {
+   "nombre": "Joint attention",
+   "autor": "Michael Tomasello (1995)",
+   "que": "Two people attending to the same thing knowing the other is attending too: the basis of how we learn to mean with others. The streamer makes it one-sided.",
+   "oracion": "b21s2"
+  }
+ ]
+}

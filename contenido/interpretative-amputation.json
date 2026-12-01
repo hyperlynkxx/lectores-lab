@@ -1,0 +1,661 @@
+{
+  "noDichos": [],
+  "fijados": [
+    {
+      "nombre": {
+        "es": "Construcción de sentido",
+        "en": "Sensemaking"
+      },
+      "autor": "Karl Weick, Sensemaking in Organizations (1995)",
+      "que": {
+        "es": "El proceso continuo por el que una persona arma una lectura plausible de lo que le pasa mientras le pasa. Nombra la capa interpretativa que querés aislar.",
+        "en": "The ongoing process by which a person builds a plausible reading of what is happening to them while it happens. It names the interpretive layer you want to isolate."
+      },
+      "frase": "A short piece on one thing a",
+      "hilo": {
+        "es": "interpretational/representational inner mechanisms",
+        "en": "interpretational/representational inner mechanisms"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Ecología de medios",
+        "en": "Media ecology"
+      },
+      "autor": "Neil Postman (1968), sobre McLuhan",
+      "que": {
+        "es": "El estudio de los medios como ambientes: no herramientas que se usan sino entornos que estructuran la percepción, el entendimiento y el sentimiento de quienes viven adentro.",
+        "en": "The study of media as environments: not tools one uses but surroundings that structure the perception, understanding and feeling of those who live inside them."
+      },
+      "frase": "A short piece on one thing a",
+      "hilo": {
+        "es": "interpretational/representational inner mechanisms",
+        "en": "interpretational/representational inner mechanisms"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Interpretante",
+        "en": "Interpretant"
+      },
+      "autor": "Charles S. Peirce (fines del siglo XIX)",
+      "que": {
+        "es": "En la semiótica de Peirce, el efecto que un signo produce en una mente: el tercer término sin el cual no hay significado. Lo que se descarga, en tu ensayo, es la producción del interpretante.",
+        "en": "In Peirce's semiotics, the effect a sign produces in a mind: the third term without which there is no meaning. What gets offloaded, in your essay, is the production of the interpretant."
+      },
+      "frase": "A short piece on one thing a",
+      "hilo": {
+        "es": "interpretational/representational inner mechanisms",
+        "en": "interpretational/representational inner mechanisms"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Andamiaje",
+        "en": "Scaffolding"
+      },
+      "autor": "David Wood, Jerome Bruner and Gail Ross (1976)",
+      "que": {
+        "es": "El apoyo que un adulto le da al niño y que se retira a medida que el niño puede solo. La descarga que no se retira nunca es su inverso.",
+        "en": "The support an adult gives a child, withdrawn as the child becomes able to do it alone. Offloading that is never withdrawn is its inverse."
+      },
+      "frase": "A short piece on one thing a"
+    },
+    {
+      "nombre": {
+        "es": "Interpasividad",
+        "en": "Interpassivity"
+      },
+      "autor": "Robert Pfaller (1996); desarrollada por Slavoj Žižek",
+      "que": {
+        "es": "Delegar en otro, o en un objeto, la experiencia que uno debería tener: la risa grabada que ríe por el espectador. Es el nombre exacto de mirar a otro reaccionar por vos.",
+        "en": "Delegating to another, or to an object, the experience one should have oneself: the canned laughter that laughs for the viewer. The exact name for watching someone else react for you."
+      },
+      "frase": "A short piece on one thing a"
+    },
+    {
+      "nombre": {
+        "es": "Autoría de sí",
+        "en": "Self-authorship"
+      },
+      "autor": "Robert Kegan; Marcia Baxter Magolda",
+      "que": {
+        "es": "La capacidad de definir las propias creencias e identidad desde adentro, en vez de tomarlas de las autoridades.",
+        "en": "The capacity to define one's own beliefs and identity from within, instead of taking them from authorities."
+      },
+      "frase": "A short piece on one thing a"
+    },
+    {
+      "nombre": {
+        "es": "Homofilia",
+        "en": "Homophily"
+      },
+      "autor": "Miller McPherson, Lynn Smith-Lovin and James Cook (2001)",
+      "que": {
+        "es": "Las redes se forman entre parecidos, y eso homogeneiza la información que circula en ellas.",
+        "en": "Networks form among the similar, and that homogenizes the information that circulates in them."
+      },
+      "frase": "A short piece on one thing a"
+    },
+    {
+      "nombre": {
+        "es": "Red de creencias",
+        "en": "Web of belief"
+      },
+      "autor": "W. V. O. Quine and J. S. Ullian, The Web of Belief (1970)",
+      "que": {
+        "es": "Las creencias no se sostienen sueltas sino como una red, donde cada una se apoya en otras y una nueva se acomoda a lo que ya hay. Nombra exacto lo «interdependiente» que le agregás a Goffman.",
+        "en": "Beliefs do not stand alone but as a web, each resting on others, and a new one fits into what is already there. It names exactly the \"interdependent\" you add to Goffman."
+      },
+      "frase": "And this idea of mechanisms that not",
+      "hilo": {
+        "es": "a set of interdependent beliefs",
+        "en": "a set of interdependent beliefs"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Análisis de marcos",
+        "en": "Frame analysis"
+      },
+      "autor": "Erving Goffman, Frame Analysis (1974)",
+      "que": {
+        "es": "Los marcos son los esquemas con que una persona responde «qué está pasando acá»: organizan la experiencia antes de cualquier juicio. Es el concepto que nombrás.",
+        "en": "Frames are the schemata with which a person answers \"what is going on here\": they organize experience before any judgment. It is the concept you name."
+      },
+      "frase": "And this idea of mechanisms that not",
+      "hilo": {
+        "es": "a set of interdependent beliefs",
+        "en": "a set of interdependent beliefs"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Esquema",
+        "en": "Schema"
+      },
+      "autor": "Frederic Bartlett, Remembering (1932)",
+      "que": {
+        "es": "Una estructura previa de conocimiento que organiza cómo se percibe y se recuerda lo nuevo. El antecedente psicológico de «lo que afecta la génesis del pensamiento nuevo».",
+        "en": "A prior structure of knowledge that organizes how the new is perceived and remembered. The psychological antecedent of \"what affects the genesis of new thought\"."
+      },
+      "frase": "And this idea of mechanisms that not",
+      "hilo": {
+        "es": "a set of interdependent beliefs",
+        "en": "a set of interdependent beliefs"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Efecto de encuadre",
+        "en": "Framing effect"
+      },
+      "autor": "Amos Tversky and Daniel Kahneman (1981)",
+      "que": {
+        "es": "La misma información, presentada de otra forma, produce decisiones distintas. Muestra que el marco opera antes que la creencia sobre el contenido.",
+        "en": "The same information, presented differently, produces different decisions. It shows that the frame operates before belief about the content."
+      },
+      "frase": "And this idea of mechanisms that not",
+      "hilo": {
+        "es": "a set of interdependent beliefs",
+        "en": "a set of interdependent beliefs"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Comunidad imaginada",
+        "en": "Imagined community"
+      },
+      "autor": "Benedict Anderson (1983)",
+      "que": {
+        "es": "La nación como comunidad sostenida por el consumo simultáneo de los mismos impresos: millones leyendo lo mismo el mismo día. Es la monocultura como vínculo.",
+        "en": "The nation as a community sustained by the simultaneous consumption of the same print: millions reading the same thing on the same day. Monoculture as a bond."
+      },
+      "frase": "As Catherine and I talked about, we",
+      "hilo": {
+        "es": "a more Monoculture",
+        "en": "a more Monoculture"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Homogeneización (mainstreaming)",
+        "en": "Mainstreaming"
+      },
+      "autor": "George Gerbner and colegas, teoría del cultivo (1980)",
+      "que": {
+        "es": "La exposición prolongada a la televisión acerca las visiones del mundo de grupos distintos a una visión común. Es el consenso por masividad.",
+        "en": "Prolonged exposure to television brings the worldviews of different groups closer to a common one. Consensus through massiveness."
+      },
+      "frase": "It produced general consensus through the mass",
+      "hilo": {
+        "es": "general consensus through massivity",
+        "en": "general consensus through massivity"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Fabricación del consenso",
+        "en": "Manufacturing consent"
+      },
+      "autor": "Walter Lippmann, Public Opinion (1922); Edward Herman and Noam Chomsky (1988)",
+      "que": {
+        "es": "El consenso público como algo que los medios producen, no como algo que surge solo. Lippmann lo acuñó; Herman y Chomsky lo volvieron un modelo de filtros.",
+        "en": "Public consensus as something the media produce, not something that arises on its own. Lippmann coined it; Herman and Chomsky turned it into a model of filters."
+      },
+      "frase": "It produced general consensus through the mass",
+      "hilo": {
+        "es": "general consensus through massivity",
+        "en": "general consensus through massivity"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Espiral del silencio",
+        "en": "Spiral of silence"
+      },
+      "autor": "Elisabeth Noelle-Neumann (1974)",
+      "que": {
+        "es": "Quien percibe que su opinión es minoritaria tiende a callarla, y eso refuerza la impresión de consenso.",
+        "en": "Those who perceive their opinion as a minority tend to keep it to themselves, which reinforces the impression of consensus."
+      },
+      "frase": "It produced general consensus through the mass",
+      "hilo": {
+        "es": "general consensus through massivity",
+        "en": "general consensus through massivity"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Dar sentido (sensegiving)",
+        "en": "Sensegiving"
+      },
+      "autor": "Dennis Gioia and Kumar Chittipeddi (1991)",
+      "que": {
+        "es": "El intento de influir en cómo otros construyen sentido, orientándolos hacia una definición de la realidad. Es un nombre de campo para tu «emiter».",
+        "en": "The attempt to influence how others make sense, steering them toward a definition of reality. A field term for your \"emitter\"."
+      },
+      "frase": "I call the one who offloads the",
+      "hilo": {
+        "es": "Interpretational Offloading Emiter",
+        "en": "Interpretational Offloading Emiter"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Intolerancia a la ambigüedad",
+        "en": "Intolerance of ambiguity"
+      },
+      "autor": "Else Frenkel-Brunswik (1949)",
+      "que": {
+        "es": "La tendencia a vivir lo ambiguo como amenaza y resolverlo rápido, aunque sea mal.",
+        "en": "The tendency to experience the ambiguous as a threat and to resolve it quickly, even badly."
+      },
+      "frase": "All these kinds of offloading of internal",
+      "hilo": {
+        "es": "epistemic relief",
+        "en": "epistemic relief"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Capacidad negativa",
+        "en": "Negative capability"
+      },
+      "autor": "John Keats (1817); retomada por Wilfred Bion (1970)",
+      "que": {
+        "es": "Poder permanecer en la incertidumbre y la duda sin salir a buscar con irritación una respuesta. Es lo que el alivio epistémico instantáneo erosiona.",
+        "en": "Being able to remain in uncertainty and doubt without irritably reaching after an answer. It is what instant epistemic relief erodes."
+      },
+      "frase": "All these kinds of offloading of internal",
+      "hilo": {
+        "es": "epistemic relief",
+        "en": "epistemic relief"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Necesidad de cierre cognitivo",
+        "en": "Need for cognitive closure"
+      },
+      "autor": "Arie Kruglanski; escala de Webster and Kruglanski (1994)",
+      "que": {
+        "es": "El deseo de tener una respuesta firme a una pregunta, cualquiera, en vez de seguir en la ambigüedad. El alivio que nombrás es su satisfacción.",
+        "en": "The desire for a firm answer to a question, any answer, rather than remaining in ambiguity. The relief you name is its satisfaction."
+      },
+      "frase": "All these kinds of offloading of internal",
+      "hilo": {
+        "es": "epistemic relief",
+        "en": "epistemic relief"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Descualificación moral",
+        "en": "Moral deskilling"
+      },
+      "autor": "Shannon Vallor (2015)",
+      "que": {
+        "es": "La pérdida de habilidades morales cuando la tecnología hace por nosotros el trabajo que las ejercitaba.",
+        "en": "The loss of moral skills when technology does for us the work that exercised them."
+      },
+      "frase": "But it leads to the deskilling of",
+      "hilo": {
+        "es": "All Offloading leads to atrophy",
+        "en": "All Offloading leads to atrophy"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Descualificación (deskilling)",
+        "en": "Deskilling"
+      },
+      "autor": "Harry Braverman, Labor and Monopoly Capital (1974)",
+      "que": {
+        "es": "La pérdida de oficio cuando un trabajo se fragmenta y su saber pasa a la máquina o a la gerencia.",
+        "en": "The loss of craft when a job is fragmented and its knowledge passes to the machine or to management."
+      },
+      "frase": "But it leads to the deskilling of",
+      "hilo": {
+        "es": "All Offloading leads to atrophy",
+        "en": "All Offloading leads to atrophy"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Dependencia epistémica",
+        "en": "Epistemic dependence"
+      },
+      "autor": "John Hardwig (1985)",
+      "que": {
+        "es": "Gran parte de lo que creemos lo creemos por confiar en otros, sin tener la evidencia. El punto es cuándo eso es racional y cuándo no.",
+        "en": "Much of what we believe we believe by trusting others, without having the evidence. The point is when that is rational and when it is not."
+      },
+      "frase": "\"X person, influencer or politician said X\"",
+      "hilo": {
+        "es": "X Person/Influencer or Politician said X",
+        "en": "X Person/Influencer or Politician said X"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Minoría de edad autoculpable",
+        "en": "Self-incurred immaturity"
+      },
+      "autor": "Immanuel Kant, «¿Qué es la Ilustración?» (1784)",
+      "que": {
+        "es": "La incapacidad de servirse del propio entendimiento sin la guía de otro, cuando no falta entendimiento sino decisión. Es tu ejemplo, con dos siglos.",
+        "en": "The inability to use one's own understanding without another's guidance, when what is lacking is not understanding but resolve. It is your example, two centuries earlier."
+      },
+      "frase": "\"X person, influencer or politician said X\"",
+      "hilo": {
+        "es": "X Person/Influencer or Politician said X",
+        "en": "X Person/Influencer or Politician said X"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Referencia social",
+        "en": "Social referencing"
+      },
+      "autor": "Joseph Campos and Craig Stenberg (1981)",
+      "que": {
+        "es": "Frente a algo ambiguo, el bebé mira la cara de un adulto para saber cómo interpretarlo antes de reaccionar. Es tu escena con el streamer, en su forma infantil.",
+        "en": "Faced with something ambiguous, the infant looks at an adult's face to know how to interpret it before reacting. It is your streamer scene, in its childhood form."
+      },
+      "frase": "halt the interpretational outpouring of their minds",
+      "hilo": {
+        "es": "halt their interpretational outpouring",
+        "en": "halt their interpretational outpouring"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Flujo en dos pasos",
+        "en": "Two-step flow"
+      },
+      "autor": "Elihu Katz and Paul Lazarsfeld, Personal Influence (1955)",
+      "que": {
+        "es": "La influencia de los medios no llega directa: pasa por líderes de opinión que la interpretan para los demás.",
+        "en": "Media influence does not arrive directly: it passes through opinion leaders who interpret it for others."
+      },
+      "frase": "halt the interpretational outpouring of their minds",
+      "hilo": {
+        "es": "halt their interpretational outpouring",
+        "en": "halt their interpretational outpouring"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Mente extendida",
+        "en": "Extended mind"
+      },
+      "autor": "Andy Clark and David Chalmers (1998)",
+      "que": {
+        "es": "Si un recurso externo cumple la función de un proceso interno y está disponible y es confiable, es parte de la mente. Dato incómodo: para esta tesis delegar no empobrece, extiende; el problema del hilo sería otro, de quién es el recurso.",
+        "en": "Cognitive processes can include objects in the environment, which function as part of the mind."
+      },
+      "frase": "Reaction channels now immerse people in a",
+      "hilo": {
+        "es": "offloading the reality representation",
+        "en": "offloading the reality representation"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Avaro cognitivo",
+        "en": "Cognitive miser"
+      },
+      "autor": "Susan Fiske and Shelley Taylor (1984)",
+      "que": {
+        "es": "El procesamiento busca ahorrar recursos con atajos, y solo se esfuerza cuando la motivación lo exige. Explicación rival: delegar la representación sería economía cognitiva, no renuncia, y responde a cuánto importa el tema.",
+        "en": "Processing seeks to save resources through shortcuts, and only makes an effort when motivation demands it. A rival explanation: offloading representation would be cognitive economy rather than surrender, and it depends on how much the topic matters."
+      },
+      "frase": "Reaction channels now immerse people in a",
+      "hilo": {
+        "es": "offloading the reality representation",
+        "en": "offloading the reality representation"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Descarga cognitiva",
+        "en": "Cognitive offloading"
+      },
+      "autor": "Evan Risko and Sam Gilbert (2016)",
+      "que": {
+        "es": "Usar una acción física o un objeto externo para bajar la exigencia cognitiva de una tarea.",
+        "en": "Using a physical action or an external object to reduce the cognitive demands of a task."
+      },
+      "frase": "Reaction channels now immerse people in a",
+      "hilo": {
+        "es": "offloading the reality representation",
+        "en": "offloading the reality representation"
+      }
+    },
+    {
+      "nombre": {
+        "es": "The Daily Me",
+        "en": "The Daily Me"
+      },
+      "autor": "Nicholas Negroponte (1995); retomado por Cass Sunstein, Republic.com (2001)",
+      "que": {
+        "es": "El diario personalizado que solo trae lo que cada lector quiere, y la pérdida de una experiencia común que eso implica.",
+        "en": "The personalized newspaper that brings each reader only what they want, and the loss of a common experience that this implies."
+      },
+      "frase": "tailored not only to you but to",
+      "hilo": {
+        "es": "the metaphysical reality YOU are living",
+        "en": "the metaphysical reality YOU are living"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Burbuja de filtro",
+        "en": "Filter bubble"
+      },
+      "autor": "Eli Pariser, The Filter Bubble (2011)",
+      "que": {
+        "es": "La personalización algorítmica que le muestra a cada uno un mundo hecho a su medida, sin que lo note. El opuesto exacto de la televisión de los 80.",
+        "en": "Algorithmic personalization that shows each person a world made to measure, without their noticing. The exact opposite of 80s television."
+      },
+      "frase": "tailored not only to you but to",
+      "hilo": {
+        "es": "the metaphysical reality YOU are living",
+        "en": "the metaphysical reality YOU are living"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Panta rhei",
+        "en": "Panta rhei"
+      },
+      "autor": "Heráclito (siglo VI a. C.)",
+      "que": {
+        "es": "Nadie se baña dos veces en el mismo río: cambia el río y cambia quien se baña. Es tu oración, en su versión más vieja.",
+        "en": "No one steps in the same river twice: the river changes and so does the one who steps in. It is your sentence, in its oldest version."
+      },
+      "frase": "Even when the same phenomenon recurs, both",
+      "hilo": {
+        "es": "the same phenomenon recurs",
+        "en": "the same phenomenon recurs"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Diferencia y repetición",
+        "en": "Difference and repetition"
+      },
+      "autor": "Gilles Deleuze (1968)",
+      "que": {
+        "es": "Toda repetición produce diferencia: lo que vuelve nunca vuelve igual.",
+        "en": "Every repetition produces difference: what returns never returns the same."
+      },
+      "frase": "Even when the same phenomenon recurs, both",
+      "hilo": {
+        "es": "the same phenomenon recurs",
+        "en": "the same phenomenon recurs"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Asimilación y acomodación",
+        "en": "Assimilation and accommodation"
+      },
+      "autor": "Jean Piaget",
+      "que": {
+        "es": "Lo nuevo se asimila a los esquemas que ya se tienen, o los esquemas se acomodan a lo nuevo. Tu gente asimila siempre.",
+        "en": "The new is assimilated into the schemas one already has, or the schemas accommodate to the new. Your people always assimilate."
+      },
+      "frase": "Some people maintain their new frames really",
+      "hilo": {
+        "es": "created from their preexisting frames",
+        "en": "created from their preexisting frames"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Perspectiva de significado",
+        "en": "Meaning perspective"
+      },
+      "autor": "Jack Mezirow (1978)",
+      "que": {
+        "es": "Los marcos con que se interpreta, que se transforman solo cuando un dilema obliga a revisarlos.",
+        "en": "The frames with which one interprets, which transform only when a dilemma forces their revision."
+      },
+      "frase": "Some people maintain their new frames really",
+      "hilo": {
+        "es": "created from their preexisting frames",
+        "en": "created from their preexisting frames"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Estructura de precomprensión",
+        "en": "Fore-structure of understanding"
+      },
+      "autor": "Martin Heidegger, Ser and tiempo (1927)",
+      "que": {
+        "es": "Toda interpretación parte de lo que ya se tiene, se ve y se concibe de antemano: no hay comprensión sin un marco previo.",
+        "en": "Every interpretation starts from what is already had, seen and conceived in advance: there is no understanding without a prior frame."
+      },
+      "frase": "Some people maintain their new frames really",
+      "hilo": {
+        "es": "created from their preexisting frames",
+        "en": "created from their preexisting frames"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Efecto de anclaje",
+        "en": "Anchoring effect"
+      },
+      "autor": "Amos Tversky and Daniel Kahneman (1974)",
+      "que": {
+        "es": "Un juicio nuevo queda pegado al primer valor que se tuvo a mano, aunque ese valor no tenga que ver.",
+        "en": "A new judgment stays close to the first value at hand, even when that value is irrelevant."
+      },
+      "frase": "Some people maintain their new frames really",
+      "hilo": {
+        "es": "created from their preexisting frames",
+        "en": "created from their preexisting frames"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Mutilación mínima",
+        "en": "Minimal mutilation"
+      },
+      "autor": "W. V. O. Quine",
+      "que": {
+        "es": "Ante algo que no encaja, la red de creencias se revisa tocando lo menos posible: se cambia lo periférico y se conserva lo central.",
+        "en": "Faced with something that does not fit, the web of belief is revised by changing as little as possible: the periphery shifts and the core is preserved."
+      },
+      "frase": "Some people maintain their new frames really",
+      "hilo": {
+        "es": "created from their preexisting frames",
+        "en": "created from their preexisting frames"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Colonización del mundo de la vida",
+        "en": "Colonization of the lifeworld"
+      },
+      "autor": "Jürgen Habermas, Teoría de la acción comunicativa (1981)",
+      "que": {
+        "es": "Los sistemas que entran en el terreno donde la gente producía sentido por sí misma y lo reemplazan.",
+        "en": "Systems entering the ground where people produced meaning on their own, and replacing it."
+      },
+      "frase": "Because the frames that you are adding",
+      "hilo": {
+        "es": "outsourced to another person",
+        "en": "outsourced to another person"
+      }
+    },
+    {
+      "nombre": {
+        "es": "Atención conjunta",
+        "en": "Joint attention"
+      },
+      "autor": "Michael Tomasello (1995)",
+      "que": {
+        "es": "Dos personas que atienden a lo mismo sabiendo que el otro también atiende: la base de cómo se aprende a significar con otros. El streamer la vuelve unilateral.",
+        "en": "Two people attending to the same thing knowing the other is attending too: the basis of how we learn to mean with others. The streamer makes it one-sided."
+      },
+      "frase": "Because the frames that you are adding",
+      "hilo": {
+        "es": "outsourced to another person",
+        "en": "outsourced to another person"
+      }
+    }
+  ],
+  "bifurcar": [],
+  "expandir": [],
+  "comentarios": [
+    {
+      "frase": "media on our beliefs, our identity",
+      "proposito": {
+        "es": "contexto",
+        "en": "context"
+      },
+      "texto": {
+        "es": "Literature of epistemic consequences of media and interactions",
+        "en": "Literature of epistemic consequences of media and interactions"
+      }
+    },
+    {
+      "frase": "provides the sensegiver, or interpretation provider",
+      "proposito": {
+        "es": "expandir",
+        "en": "expand"
+      },
+      "texto": {
+        "es": "Lots to talk about the idea of providers, like epistemic providers",
+        "en": "Lots to talk about the idea of providers, like epistemic providers"
+      }
+    },
+    {
+      "frase": "with a representational picture of reality",
+      "proposito": {
+        "es": "expandir",
+        "en": "expand"
+      },
+      "texto": {
+        "es": "Related to illiteracy, and the way it leave the individual vulnerable due to the lackof cognitive/linguistic tooling",
+        "en": "Related to illiteracy, and the way it leave the individual vulnerable due to the lackof cognitive/linguistic tooling"
+      }
+    },
+    {
+      "frase": "is that when you are watching",
+      "proposito": {
+        "es": "expandir",
+        "en": "expand"
+      },
+      "texto": {
+        "es": "Simulation-esque, reacting to someone reacting to a piece in a medium that refers to something",
+        "en": "Simulation-esque, reacting to someone reacting to a piece in a medium that refers to something"
+      }
+    }
+  ]
+}

@@ -1,3 +1,6 @@
 .corrida-en-curso
 node_modules/
 dist/
+servidor/datos/
+test-results/
+*.tsbuildinfo

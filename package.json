@@ -1,0 +1,32 @@
+{
+  "name": "lectores-lab",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "servidor": "node servidor/almacen.mjs",
+    "fragmento": "node scripts/fragmento.mjs",
+    "sembrar": "node scripts/sembrar.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "playwright": "^1.65.1",
+    "typescript": "^6.0.3",
+    "vite": "8.3.0"
+  },
+  "overrides": {
+    "rolldown": "1.2.8"
+  }
+}

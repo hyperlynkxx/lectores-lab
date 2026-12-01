@@ -1,0 +1,218 @@
+/* La piel de hyperlynkx, copiada de hyperlynkx-main/src/index.css (no importada): Fraunces para los
+   títulos contra Inter para el cuerpo, monocroma, un solo acento con hue (el violeta del micelio), y
+   los colores de los pares de /r/cat-turner. Sin Tailwind: los mismos tokens en CSS plano. */
+@import "@fontsource-variable/fraunces/opsz.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/700.css";
+
+:root {
+  --font-serif: "Fraunces Variable", ui-serif, Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --accent-mycelium: #b37cff;
+  --accent-mycelium-glow: rgba(179, 124, 255, 0.6);
+  --accent-thinker: #8ade7c;
+  --shadow-card: rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.06) 0px 1px 2px -1px, rgba(0, 0, 0, 0.04) 0px 2px 4px 0px;
+  --color-faint: #b0b0b0;
+  --background: #ffffff;
+  --foreground: #202020;
+  --card: #fcfcfc;
+  --popover: #ffffff;
+  --secondary: #eeeeee;
+  --muted: #f7f7f7;
+  --muted-foreground: #646464;
+  --border: #e8e8e8;
+  --ring: #8f8f8f;
+  --destructive: oklch(0.577 0.245 27.325);
+  --radius: 0.75rem;
+  --scroll-pulgar: rgb(0 0 0 / 0.16);
+  --ok: #3f9a5c;
+}
+.dark {
+  --shadow-card: none;
+  --color-faint: #57575a;
+  --background: #0f0f10;
+  --foreground: #ffffff;
+  --card: #1d1d1e;
+  --popover: #1d1d1e;
+  --secondary: #29292a;
+  --muted: #29292a;
+  --muted-foreground: #a4a4a4;
+  --border: #353536;
+  --ring: #ffffff;
+  --destructive: oklch(0.704 0.191 22.216);
+  --scroll-pulgar: rgb(255 255 255 / 0.16);
+  --ok: #6cc489;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-color: var(--border);
+}
+html {
+  font-family: var(--font-sans);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--scroll-pulgar);
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background-clip: content-box;
+}
+
+.essay-heading {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  font-size: 1.875rem;
+  line-height: 1.13;
+  margin: 0;
+}
+.essay-dek {
+  font-size: 1rem;
+  line-height: 1.63;
+  color: var(--color-faint);
+}
+.essay-prose {
+  font-size: 1rem;
+  line-height: 1.63;
+}
+.essay-prose :where(p) {
+  margin: 0 0 1.5rem;
+}
+.essay-prose :where(h2) {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.63;
+  margin: 3rem 0 1rem;
+}
+.essay-prose :where(a) {
+  color: inherit;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--color-faint);
+}
+.essay-caption {
+  font-size: 0.8125rem;
+  line-height: 1.63;
+  color: var(--muted-foreground);
+}
+.essay-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+}
+
+/* los colores de los pares, de intercambio.css */
+.ix-c-ambar { --ix: #e0a526; }
+.ix-c-verde { --ix: #4caf6a; }
+.ix-c-lima { --ix: #9bbf2e; }
+.ix-c-violeta { --ix: #8b6cf0; }
+.ix-c-azul { --ix: #3b8fe0; }
+.ix-c-rosa { --ix: #e0608f; }
+.ix-c-cian { --ix: #22a6b8; }
+.ix-c-naranja { --ix: #ec7a35; }
+.ix-c-rojo { --ix: #d9534f; }
+
+/* botones y campos, en la austeridad de la piel */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  line-height: 1;
+  padding: 9px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.btn:hover {
+  background: var(--muted);
+}
+.btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.btn-primario {
+  background: var(--foreground);
+  color: var(--background);
+  border-color: var(--foreground);
+}
+.btn-primario:hover {
+  background: var(--foreground);
+  opacity: 0.88;
+}
+.btn-chico {
+  padding: 6px 10px;
+  font-size: 12px;
+}
+.btn-ok {
+  color: var(--ok);
+  border-color: color-mix(in srgb, var(--ok) 45%, var(--border));
+}
+.btn-no {
+  color: var(--destructive);
+  border-color: color-mix(in srgb, var(--destructive) 40%, var(--border));
+}
+.campo {
+  width: 100%;
+  font-size: 15px;
+  line-height: 1.55;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--background);
+  resize: vertical;
+}
+.campo:focus {
+  outline: none;
+  border-color: var(--ring);
+}
+.etiqueta {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+.inventado {
+  display: inline-block;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  border-radius: 999px;
+  border: 1px dashed var(--color-faint);
+  color: var(--muted-foreground);
+  vertical-align: middle;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
